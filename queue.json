@@ -2,33 +2,17 @@
   "_izoh": "Faqat egasi 'ha' degan postlar. post_at = UTC (Toshkent -5 soat).",
   "posts": [
     {
-      "id": "2026-12-09-ai-koz-tegishi",
-      "post_at": "2026-12-09T14:00:00Z",
+      "id": "2026-12-10-ai-palto",
+      "post_at": "2026-12-10T14:00:00Z",
       "targets": [
         {
           "connector": "instagram",
           "account": "17841464598267455",
           "action": "create_video_post",
           "params": {
-            "video_url": "https://raw.githubusercontent.com/urunboevashahnoza-collab/shahnoza-media/main/videos/2026-12-09-koz-tegishi.mp4",
-            "caption": "Кўз тегиши ростми? 👁 Ундан сақланишнинг 3 оддий одати 👇\n\n1️⃣ Бировнинг нарсаси ёқса — «Машааллоҳ, Таборакаллоҳ» денг\n2️⃣ Эрталаб ва кечқурун «Фалақ» ва «Нос» сураларини ўқинг\n3️⃣ Ҳар бир неъматингизни кўз-кўз қилаверманг\n\nЭнг катта ҳимоя — Аллоҳга таваккул 🤲\n📌 Сақлаб қўйинг ва яқинларингизга юборинг!\n\n#кўзтегиши #ҳадис #ҳикмат #ислом #дуо #ibratli #reelsuz",
+            "video_url": "https://raw.githubusercontent.com/urunboevashahnoza-collab/shahnoza-media/main/videos/2026-12-10-palto.mp4",
+            "caption": "Отам 20 йил битта пальтода юрди… 🧥\n\nБиз кулардик: «Ота, янгисини олинг!»\nУ эса: «Бу ҳали иссиқ», дерди.\nБир куни шкафни очсам — конвертлар. Ҳар бирида биз учун ёзув…\nЎзи учун эса — биронтаси ҳам йўқ эди. 💔\n\nОтангиз ҳаёт бўлса, бугун унга қўнғироқ қилинг 📞\n👇 Отасини соғинган дўстингизга юборинг!\n\n#ота #ибратлиҳикоя #ҳикмат #оила #reelsuz",
             "is_ai_generated": true,
-            "share_to_feed": true
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-zenix-biznes-001",
-      "post_at": "2026-12-09T14:00:00Z",
-      "targets": [
-        {
-          "connector": "instagram",
-          "account": "17841480272869401",
-          "action": "create_video_post",
-          "params": {
-            "video_url": "https://raw.githubusercontent.com/urunboevashahnoza-collab/shahnoza-media/main/videos/2026-12-09-zenix-biznes-001.mp4",
-            "caption": "Дўкон очмоқчимисиз? 🛍 2026 йилда харидор 3 нарсага қарайди 👇\n\n1️⃣ Тез жавоб — Директ ва Телеграмда\n2️⃣ Ишонч — ҳақиқий расм, аниқ нарх, аниқ манзил\n3️⃣ Танлов — бутун оила учун бир жойда\n\nХаридор арзонни эмас — ишончлини танлайди. 📌 Сақлаб қўйинг!\n\n📍 Мастчоҳ · ☎ +992 92 931 51 84 · Оптом ва дона\n#zenixtj #бизнес #дўкон #мастчоҳ #таджикистан #оёқкийим",
             "share_to_feed": true
           }
         }
